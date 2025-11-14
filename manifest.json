@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "X-meh",
-  "description": "Couldn't care",
+  "name": "i don't even care",
+  "description": "i don't even care",
   "version": "0.1",
   "permissions": ["storage"],
   "host_permissions": ["https://*.x.com/*"],
